@@ -1,0 +1,12 @@
+name: Linux
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: make -j4 CFLAGS="-std=c11 -O2 -Wall -Wextra -Wpedantic -Werror"
+      - run: make check

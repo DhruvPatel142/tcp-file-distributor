@@ -1,0 +1,16 @@
+/Part*/server
+/Part*/client
+*.exe
+*.o
+*.log
+*.csv
+*.png
+*.svg
+*.part
+__pycache__/
+/raw-img/
+/Results/
+/downloads/
+/received/
+/shared/
+*.zip
